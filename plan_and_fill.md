@@ -1,4 +1,4 @@
-# Plan-Then-Fill: Four Ways We Tried to "Create / Inject Structure" — and Why They Fail
+# Plan-Then-Fill: 
 
 *The hypothesis: have the frozen model **first produce a plan / control-flow structure, then
 fill the content blocks** — all at inference time, one model. This document records the four
